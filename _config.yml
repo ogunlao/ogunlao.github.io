@@ -28,8 +28,8 @@ social:
 
 # Top navigation
 menu:
-  - { title: About, url: /about/ }
-  - { title: Posts, url: / }
+  - { title: About, url: / }
+  - { title: Posts, url: /blog/ }
   - { title: Archive, url: /archive/ }
   - { title: Publications, url: /publications.html }
   - { title: Projects, url: /projects.html }
@@ -63,7 +63,7 @@ plugins:
   - jekyll-redirect-from
 
 paginate: 10
-paginate_path: "/page/:num/"
+paginate_path: "/blog/page:num/"
 
 defaults:
   - scope: { path: "", type: posts }

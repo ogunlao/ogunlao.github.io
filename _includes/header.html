@@ -10,8 +10,8 @@
     <ul id="menu">
       {% for item in site.menu %}
       {% assign active = false %}
-      {% if item.url == "/" %}
-        {% if page.url == "/" or page.url contains "/page/" or page.layout == "post" %}{% assign active = true %}{% endif %}
+      {% if item.url == "/blog/" %}
+        {% if page.url == "/blog/" or page.url contains "/blog/page" or page.collection == "posts" %}{% assign active = true %}{% endif %}
       {% elsif page.url == item.url %}
         {% assign active = true %}
       {% endif %}

@@ -4,8 +4,8 @@ Source for [Sewade Ogun's blog](https://ogunlao.github.io/), built with Jekyll a
 
 ## Writing
 
-- New post: add `_posts/YYYY-MM-DD-slug.md` with `title`, `tags` and optionally `description` (shown under the title and on the home page) in the front matter. Posts use the Distill layout; Disqus comments, math and reading time are on by default.
-- Add `hidden: true` to a post to keep it off the home page; it stays in the archive and search.
+- New post: add `_posts/YYYY-MM-DD-slug.md` with `title`, `tags` and optionally `description` (shown under the title and on the blog page) in the front matter. Posts use the Distill layout; Disqus comments, math and reading time are on by default.
+- Add `hidden: true` to a post to keep it off the blog page (`/blog/`); it stays in the archive and search.
 - Table of contents: put `1. TOC` followed by `{:toc}` where it should appear.
 - News, talks, publications and projects live in `_data/*.yml`.
 
@@ -20,7 +20,7 @@ description: One-line summary shown under the title.
 bibliography: my-post.bib   # file in assets/bibliography/
 authors:                    # optional; defaults to the site author
   - name: Sewade Ogun
-    url: https://ogunlao.github.io/about/
+    url: https://ogunlao.github.io/
     affiliation: GetVocal AI
 ```
 

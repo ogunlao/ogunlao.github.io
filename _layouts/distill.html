@@ -23,7 +23,7 @@ layout: default
       {% if page.authors %}
         {% for a in page.authors %}<p>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.affiliation %}<br><span class="affiliation">{{ a.affiliation }}</span>{% endif %}</p>{% endfor %}
       {% else %}
-        <p><a href="{{ '/about/' | relative_url }}">{{ site.author.name }}</a></p>
+        <p><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></p>
       {% endif %}
     </div>
     <div>
