@@ -28,11 +28,11 @@ social:
 
 # Top navigation
 menu:
+  - { title: About, url: /about/ }
   - { title: Posts, url: / }
   - { title: Archive, url: /archive/ }
   - { title: Publications, url: /publications.html }
   - { title: Projects, url: /projects.html }
-  - { title: About, url: /about/ }
   - { title: Search, url: /search/ }
 
 # Tags are hidden until there are enough posts to make them useful.
